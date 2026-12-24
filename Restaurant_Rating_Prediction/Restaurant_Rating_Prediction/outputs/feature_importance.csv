@@ -1,0 +1,14 @@
+Feature,Permutation_importance,Std,Random_forest_importance
+Votes,0.5731,0.0198,0.3819
+Cuisines,0.0893,0.0045,0.1075
+Latitude,0.0593,0.0052,0.1011
+Longitude,0.0453,0.0030,0.1306
+Currency,0.0259,0.0043,0.0608
+Average Cost for two,0.0250,0.0031,0.0656
+Country Code,0.0177,0.0031,0.0471
+Price range,0.0109,0.0027,0.0457
+City,0.0078,0.0009,0.0257
+Has Online delivery,0.0069,0.0014,0.0134
+Has Table booking,0.0015,0.0008,0.0061
+Cuisine count,0.0014,0.0011,0.0143
+Is delivering now,0.0001,0.0000,0.0002

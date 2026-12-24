@@ -1,0 +1,188 @@
+Encoded_feature,Coefficient
+categorical__City_Ghaziabad,-0.6609
+categorical__City_Jakarta,0.5197
+categorical__City_Ankara,0.5071
+categorical__City_Puducherry,-0.5068
+categorical__City_Des Moines,0.5048
+categorical__City_Boise,0.4737
+categorical__City_Noida,-0.4655
+categorical__City_Davenport,0.4650
+categorical__City_Cedar Rapids/Iowa City,0.4308
+categorical__City_Rest of Hawaii,0.4077
+categorical__City_Aurangabad,-0.4044
+categorical__City_Dalton,0.3952
+categorical__City_Faridabad,-0.3934
+categorical__City_Nashik,-0.3889
+categorical__City_Mumbai,-0.3886
+categorical__City_New Delhi,-0.3868
+categorical__City_Orlando,0.3814
+categorical__City_Gurgaon,-0.3753
+categorical__City_Allahabad,-0.3657
+categorical__City_Rio de Janeiro,0.3600
+categorical__City_Varanasi,-0.3569
+categorical__City_Mysore,-0.3209
+categorical__City_Mangalore,-0.3137
+categorical__Country Code_14,-0.3112
+cuisine__modern indian,0.3063
+cuisine__modern australian,-0.3047
+categorical__City_Gainesville,0.3041
+categorical__City_Ranchi,-0.2826
+categorical__City_Macon,0.2719
+categorical__City_Tampa Bay,0.2715
+categorical__City_Columbus,0.2709
+skewed__Votes,0.2697
+categorical__City_Augusta,0.2671
+cuisine__indonesian,0.2623
+cuisine__salad,-0.2606
+categorical__City_Athens,0.2578
+categorical__City_London,0.2511
+categorical__City_Patna,-0.2489
+cuisine__juices,0.2395
+categorical__City_Pretoria,0.2357
+categorical__Currency_Indonesian Rupiah(IDR),-0.2058
+categorical__Country Code_94,-0.2058
+cuisine__pizza,-0.2029
+categorical__City_Sioux City,0.1870
+categorical__Currency_Pounds(��),0.1867
+categorical__Country Code_215,0.1867
+categorical__Currency_Dollar($),-0.1836
+categorical__City_Kolkata,-0.1826
+cuisine__tea,0.1769
+categorical__City_infrequent_sklearn,0.1719
+categorical__City_Pune,-0.1682
+categorical__City_Bras�_lia,-0.1652
+categorical__City_Pensacola,0.1590
+cuisine__international,0.1575
+cuisine__hyderabadi,0.1519
+cuisine__korean,0.1499
+categorical__City_Bangalore,-0.1433
+categorical__City_Surat,-0.1422
+categorical__City_Kochi,-0.1413
+categorical__City_Amritsar,-0.1401
+cuisine__beverages,0.1380
+cuisine__tex-mex,-0.1347
+cuisine__spanish,-0.1277
+categorical__Country Code_30,0.1273
+categorical__Currency_Brazilian Real(R$),0.1273
+categorical__City_Chandigarh,-0.1262
+cuisine__middle eastern,0.1212
+cuisine__malaysian,-0.1190
+categorical__City_Abu Dhabi,0.1163
+cuisine__healthy food,0.1156
+categorical__City_Kanpur,-0.1155
+categorical__City_Birmingham,-0.1154
+cuisine__sandwich,0.1137
+categorical__City_Savannah,0.1131
+cuisine__mediterranean,0.1130
+cuisine__asian,0.1120
+cuisine__thai,0.1106
+categorical__City_Sharjah,-0.1096
+cuisine__vietnamese,0.1081
+cuisine__desserts,0.1053
+categorical__City_Pocatello,0.1046
+cuisine__greek,0.1038
+cuisine__chinese,-0.1037
+cuisine__bar food,0.1026
+categorical__Country Code_189,-0.0990
+categorical__Currency_Rand(R),-0.0990
+cuisine__continental,0.0960
+categorical__City_Bhopal,0.0958
+categorical__City_Jaipur,-0.0954
+categorical__City_Ahmedabad,-0.0935
+cuisine__bengali,0.0932
+categorical__City_Guwahati,0.0927
+cuisine__brazilian,0.0915
+categorical__City_Chennai,-0.0882
+categorical__City_Vadodara,-0.0869
+cuisine__ice cream,0.0862
+categorical__City_Waterloo,0.0862
+cuisine__north indian,-0.0803
+categorical__City_Agra,0.0803
+categorical__Country Code_214,0.0783
+categorical__Currency_Emirati Diram(AED),0.0783
+cuisine__mexican,0.0765
+categorical__Country Code_216,0.0760
+categorical__Country Code_1,0.0752
+categorical__Currency_Indian Rupees(Rs.),0.0752
+cuisine__breakfast,-0.0741
+categorical__City_Dubai,0.0716
+categorical__City_S��o Paulo,-0.0675
+categorical__Currency_Qatari Rial(QR),0.0661
+categorical__Country Code_166,0.0661
+categorical__City_Doha,0.0661
+categorical__City_Dubuque,0.0645
+categorical__Country Code_infrequent_sklearn,0.0640
+categorical__City_Indore,-0.0628
+categorical__Country Code_148,-0.0623
+categorical__Currency_NewZealand($),-0.0623
+cuisine__european,0.0615
+numeric__Latitude,-0.0614
+cuisine__cafe,0.0610
+categorical__City_Dehradun,0.0601
+categorical__Currency_Botswana Pula(P),0.0599
+categorical__Country Code_162,0.0599
+categorical__City_Auckland,-0.0595
+cuisine__finger food,-0.0590
+categorical__City_Edinburgh,0.0589
+cuisine__british,0.0582
+cuisine__rajasthani,-0.0578
+cuisine__grill,-0.0567
+cuisine__american,-0.0553
+categorical__City_Goa,-0.0549
+cuisine__cajun,0.0530
+cuisine__south indian,-0.0530
+cuisine__vegetarian,-0.0519
+cuisine__fast food,-0.0513
+cuisine__turkish,-0.0495
+categorical__City_Bhubaneshwar,-0.0457
+cuisine__raw meats,0.0452
+cuisine__italian,0.0434
+cuisine__bakery,0.0424
+categorical__City_Coimbatore,0.0417
+categorical__City_Colombo,-0.0415
+categorical__Country Code_191,-0.0415
+categorical__Currency_Sri Lankan Rupee(LKR),-0.0415
+cuisine__tibetan,-0.0401
+cuisine__sushi,0.0392
+cuisine__street food,0.0369
+numeric__Price range,0.0367
+categorical__City_Ludhiana,0.0364
+cuisine__lebanese,-0.0359
+cuisine__mithai,-0.0355
+cuisine__kerala,0.0339
+cuisine__mughlai,-0.0339
+categorical__City_Albany,-0.0322
+categorical__City_Vizag,0.0313
+categorical__City_Valdosta,-0.0268
+categorical__City_Lucknow,-0.0254
+cuisine__tapas,0.0254
+cuisine__burger,0.0253
+cuisine__southern,-0.0252
+cuisine__biryani,0.0243
+categorical__City_Nagpur,0.0240
+categorical__City_Cape Town,-0.0228
+skewed__Average Cost for two,-0.0184
+cuisine__coffee and tea,-0.0181
+cuisine__steak,-0.0156
+categorical__Has Online delivery_No,0.0154
+categorical__Has Online delivery_Yes,-0.0154
+numeric__Longitude,0.0149
+cuisine__seafood,-0.0148
+cuisine__kashmiri,-0.0130
+categorical__Country Code_184,-0.0124
+categorical__City_Singapore,-0.0124
+cuisine__indian,-0.0089
+numeric__Cuisine count,-0.0087
+categorical__City_Manchester,-0.0079
+cuisine__arabian,0.0077
+cuisine__french,-0.0072
+cuisine__japanese,0.0033
+cuisine__bbq,-0.0030
+categorical__City_Wellington City,-0.0028
+categorical__City_Hyderabad,-0.0019
+categorical__Is delivering now_Yes,-0.0015
+categorical__Is delivering now_No,0.0015
+categorical__Country Code_208,-0.0012
+categorical__Currency_Turkish Lira(TL),-0.0012
+categorical__Has Table booking_No,0.0006
+categorical__Has Table booking_Yes,-0.0006
